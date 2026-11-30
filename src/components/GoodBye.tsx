@@ -8,11 +8,7 @@ export default function GoodBye({ onProceed }: { onProceed: () => void }) {
   const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const isMobile = useIsMobile();
 
-  const farewellMessage = `Thank you for these five months. They may have been short, but they gave me memories I'll carry for a lifetime. I'll always cherish every moment we spent together—the genuine laughter, the late conversations, the quiet moments, and every second that made me believe we had something real.
-
-As we go our separate ways, I just want you to remember one thing: I loved you sincerely, and I cared for you with everything I had. Even if this is where our story ends, a part of me will always be grateful that our paths crossed.
-
-Take care of yourself. Goodbye.`;
+  const farewellMessage = `Wishing you all the best. May you always be happy and have a beautiful future ahead. I believe somewhere in another universe, there's a version of us who fought harder and never let go. Take care, and goodbye.`;
 
   useEffect(() => {
     // Type out the farewell message character by character
@@ -75,16 +71,6 @@ Take care of yourself. Goodbye.`;
           marginBottom: isMobile ? "1.5rem" : "2rem",
         }}
       >
-        <div
-          style={{
-            fontSize: isMobile ? "2rem" : "3rem",
-            opacity: 0.8,
-            animation: "goodbye-heart-pulse 1.5s ease-in-out infinite",
-          }}
-        >
-          💔
-        </div>
-
         {/* Proceed button - appears only after typing is done */}
         {isTypingFinished && (
           <button
@@ -156,14 +142,6 @@ Take care of yourself. Goodbye.`;
         ~ until we meet again ~
         <br />~ july 27, 2026 — chubabi signing off ~
       </div>
-
-      {/* Keyframes for heart pulse */}
-      <style>{`
-        @keyframes goodbye-heart-pulse {
-          0%, 100% { transform: scale(1); opacity: 0.8; }
-          50% { transform: scale(1.1); opacity: 1; }
-        }
-      `}</style>
     </div>
   );
 }
