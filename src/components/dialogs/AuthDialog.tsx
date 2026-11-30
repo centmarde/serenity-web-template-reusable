@@ -88,7 +88,7 @@ const AuthDialog: React.FC<AuthDialogProps> = ({
 
   // Format date for display (YYYY-MM-DD to a more readable format)
   const formatDateHint = () => {
-    return "MM-DD-YYYY format (e.g., 02-14-2024)";
+    return "MM-DD-YYYY format (e.g., 02-16-2026)";
   };
 
   return (
@@ -180,6 +180,9 @@ const AuthDialog: React.FC<AuthDialogProps> = ({
                   <Heart className="h-4 w-4 text-red-600" />
                   <AlertDescription className="text-red-700 text-sm">
                     {error}
+                    <br />
+                    <br />
+                    💡 Hint: try Feb 16, 2026
                   </AlertDescription>
                 </Alert>
               )}
